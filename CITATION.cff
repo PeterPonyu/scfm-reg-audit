@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this protocol or software, please cite the archived release."
+message: "If you use this protocol or software, please cite the article in preferred-citation."
 title: "scReg-Eval: a fixed-panel audit of motif-accessibility alignment in single-cell RNA foundation-model gene graphs"
 type: software
 authors:
@@ -24,3 +24,23 @@ keywords:
   - audit protocol
 version: "0.6.0"
 date-released: 2026-11-01
+preferred-citation:
+  type: article
+  title: "A fixed-panel audit of motif-accessibility alignment in single-cell RNA foundation-model gene graphs"
+  authors:
+    - family-names: "Fu"
+      given-names: "Zeyu"
+      orcid: "https://orcid.org/0009-0001-8329-0108"
+    - family-names: "Pu"
+      given-names: "Xin"
+    - family-names: "Yu"
+      given-names: "Kuan"
+    - family-names: "Wang"
+      given-names: "Junping"
+    - family-names: "Wang"
+      given-names: "Song"
+  journal: "Array"
+  volume: "33"
+  start: "101566"
+  year: 2027
+  doi: "10.1016/j.array.2026.101566"
