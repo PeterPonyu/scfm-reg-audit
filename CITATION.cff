@@ -17,8 +17,8 @@ keywords:
   - motif-accessibility proxy
   - randomization inference
   - audit protocol
-version: "0.6.0"
-date-released: 2026-11-01
+version: "0.6.1"
+date-released: 2026-12-27
 preferred-citation:
   type: article
   title: "A fixed-panel audit of motif-accessibility alignment in single-cell RNA foundation-model gene graphs"
