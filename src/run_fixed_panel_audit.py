@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """
 scfm-reg-audit v2 — driver: produce the fixed-TF-panel audit, replacing the
-bootstrap-CI / MDE / superpopulation interpretation retired in LEGACY_INFERENCE_NOTE.md.
+bootstrap-CI / MDE / superpopulation interpretation is no longer used.
 
 Writes (only after full-test pass per blocker gate):
   results/v2/fixed_panel_audit_v2.json         (pooled + per-type + cross-tissue rows)

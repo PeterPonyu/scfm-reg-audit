@@ -33,8 +33,7 @@ evaluation samples (`r3_split.py`), the five-donor bone-marrow analysis (`r3_bmm
 reproduction of the registered streams (`r3_reproduce_registered.py`), the weight check
 (`r3_scf_verify.py`), aggregation and multiplicity adjustment (`r3_aggregate.py`), table
 generation (`r3_tables.py`) and the figure code (`viz/`). `R3_PLAN.md` lists the decision rules,
-which were fixed and checksummed before these analyses were run (this copy omits cross-references
-to the journal's review; the checksummed original is in the Zenodo archive); addendum A records the decision
+which were fixed and checksummed before these analyses were run; addendum A records the decision
 taken after the calibration result, and addendum B records the four calibration contexts added
 after the family results. Input locations are set in `paths.local.json` (schema in
 `paths.example.json`) or by environment variables, as described in `r3paths.py`.

@@ -1,6 +1,6 @@
 # Licensing
 
-This project uses two licenses, decided by the project owner on 2026-07-31:
+This project uses two licenses:
 
 - **Original code**: `src/`, `validate_artifacts.py`, and, in the Zenodo archive, the
   scripts under `figures/` (`*.R`, `*.py`, `*.sh`): [MIT License](LICENSE).
